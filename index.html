@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little World For My Kuchu Puchu ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="ambient" aria-hidden="true"><div id="floatingLayer"></div></div>
+
+  <!-- 1. PASSWORD PAGE -->
+  <section id="lockScreen" class="lock-screen">
+    <div class="lock-card reveal">
+      <div class="envelope">
+        <div class="envelope-letter">💌</div>
+        <div class="envelope-body"></div>
+        <div class="envelope-flap"></div>
+        <div class="wax-heart">❤️</div>
+      </div>
+      <p class="eyebrow">Ek chota sa surprise</p>
+      <h1>Hey My Kuchu Puchu! ❤️</h1>
+      <p class="lock-subtitle">Someone has created a little world just for you...</p>
+      <form id="passwordForm" autocomplete="off">
+        <input id="passwordInput" type="password" placeholder="Dil ka password likho, Jaan...">
+        <button type="submit" class="btn btn-gold">Unlock My Love 💌</button>
+        <p id="passwordError" class="password-error"></p>
+      </form>
+      <p class="lock-hint">Hint: woh teen lafz jo main tumhein har roz kehna chahti hoon. 🤭</p>
+    </div>
+  </section>
+  <div id="unlockBurst" class="unlock-burst" aria-hidden="true"></div>
+
+  <div id="app" class="app hidden">
+    <header class="topbar">
+      <button class="brand" data-go="welcome" type="button">For My Kuchu Puchu ❤️</button>
+      <nav class="main-nav">
+        <button type="button" data-go="welcome">Home</button>
+        <button type="button" data-go="story">Our Story</button>
+        <button type="button" data-go="memories">Memories</button>
+        <button type="button" data-go="letter">Love Letter</button>
+        <button type="button" data-go="reasons">Reasons</button>
+        <button type="button" data-go="questions">Questions</button>
+        <button type="button" data-go="final">Surprise</button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- 2. WELCOME PAGE -->
+      <section class="page active" id="page-welcome">
+        <div class="hero">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Sirf tumhare liye, Jaan</p>
+            <h2>Welcome to Your Little World, Jaan ❤️</h2>
+            <p class="lead">Yeh choti si website sirf tumhare liye banayi hai, kyun ke tum meri zindagi ka sab se khoobsurat hissa ho.</p>
+            <p>Is duniya ke har page mein mera dil hai — kuch yaadein, kuch baatein, aur bohat saara pyaar. Aaram se dekho, muskurao, aur yaad rakho ke tum kitne special ho.</p>
+            <button class="btn btn-gold" type="button" data-go="story">Let's Begin Our Love Story ❤️</button>
+          </div>
+          <figure class="hero-photo reveal">
+            <img src="assets/kuchu puchu.1.jpeg" alt="Mera Kuchu Puchu">
+            <figcaption>Mera favourite person ❤️</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 3. OUR LOVE STORY -->
+      <section class="page" id="page-story">
+        <div class="section-head reveal">
+          <p class="eyebrow">Hamari kahani</p>
+          <h2>Our Love Story</h2>
+          <p>Har khoobsurat kahani ke kuch khaas panne hote hain. Yeh hamare hain.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-card reveal"><span class="timeline-icon">🌸</span><p class="timeline-date">[ Tarih yahan likhein ]</p><h3>The Day We Met</h3><p>Woh din jab meri zindagi mein ek aisa insaan aaya, jis ne sab kuch khoobsurat bana diya.</p></article>
+          <article class="timeline-card reveal"><span class="timeline-icon">💬</span><p class="timeline-date">[ Tarih yahan likhein ]</p><h3>Our First Conversation</h3><p>Pehli baat cheet, pehli muskurahat... aur dil ne chupke se keh diya tha, yeh insaan khaas hai.</p></article>
+          <article class="timeline-card reveal"><span class="timeline-icon">📸</span><p class="timeline-date">[ Apni yaad yahan likhein ]</p><h3>Our Special Memories</h3><p>Choti choti baatein, hansna, aur woh lamhe jo aaj bhi yaad karke dil khush ho jata hai.</p></article>
+          <article class="timeline-card reveal"><span class="timeline-icon">✨</span><p class="timeline-date">[ Apna lamha yahan likhein ]</p><h3>Our Beautiful Moments</h3><p>Tumhare saath guzra har lamha mere liye ek tohfa hai, Jaan.</p></article>
+          <article class="timeline-card reveal"><span class="timeline-icon">🤝</span><p class="timeline-date">Har din</p><h3>Our Journey Together</h3><p>Haath mein haath, dil se dil — hum har din apni kahani ko aur khoobsurat banate hain.</p></article>
+          <article class="timeline-card reveal"><span class="timeline-icon">🌙</span><p class="timeline-date">Hamesha</p><h3>Our Future Dreams</h3><p>Meri har dua mein tum ho, aur mere har khwab mein hamara saath.</p></article>
+        </div>
+      </section>
+
+      <!-- 4. OUR MEMORIES / PICTURES -->
+      <section class="page" id="page-memories">
+        <div class="section-head reveal">
+          <p class="eyebrow">Tasaveer mein chupa pyaar</p>
+          <h2>Our Memories</h2>
+          <p>Har tasveer mein mera Kuchu Puchu. Kisi bhi photo par click karo, Jaan.</p>
+        </div>
+        <div class="gallery">
+          <figure class="polaroid reveal" data-caption="Meri duniya ka sab se khoobsurat chehra ❤️"><img src="assets/kuchu puchu.1.jpeg" alt="Kuchu Puchu 1" loading="lazy"><figcaption>Meri duniya ❤️</figcaption></figure>
+          <figure class="polaroid reveal" data-caption="Tumhari smile meri favourite hai 😍"><img src="assets/kuchu puchu.2.jpeg" alt="Kuchu Puchu 2" loading="lazy"><figcaption>That smile 😍</figcaption></figure>
+          <figure class="polaroid reveal" data-caption="Mera Jaan, mera sukoon 🌸"><img src="assets/kuchu puchu.3.jpeg" alt="Kuchu Puchu 3" loading="lazy"><figcaption>Mera sukoon 🌸</figcaption></figure>
+          <figure class="polaroid reveal" data-caption="Tum ho to har din special hai ✨"><img src="assets/kuchu puchu.4.jpeg" alt="Kuchu Puchu 4" loading="lazy"><figcaption>Har din special ✨</figcaption></figure>
+          <figure class="polaroid reveal" data-caption="Mere dil ka sab se pyaara hissa 💖"><img src="assets/kuchu puchu.5.jpeg" alt="Kuchu Puchu 5" loading="lazy"><figcaption>Dil ka hissa 💖</figcaption></figure>
+          <figure class="polaroid reveal" data-caption="Tumhare saath har lamha khoobsurat hai 🌹"><img src="assets/kuchu puchu.6.jpeg" alt="Kuchu Puchu 6" loading="lazy"><figcaption>Har lamha khoobsurat 🌹</figcaption></figure>
+          <figure class="polaroid reveal" data-caption="Mera favourite person, hamesha 🤍"><img src="assets/kuchu puchu.7.jpeg" alt="Kuchu Puchu 7" loading="lazy"><figcaption>Favourite person 🤍</figcaption></figure>
+          <figure class="polaroid reveal" data-caption="Tum meri khushi ho, Jaan 😊"><img src="assets/kuchu puchu.8.jpeg" alt="Kuchu Puchu 8" loading="lazy"><figcaption>Meri khushi 😊</figcaption></figure>
+          <figure class="polaroid reveal" data-caption="Allah ka shukar hai ke tum mile 🙏❤️"><img src="assets/kuchu puchu.9.jpeg" alt="Kuchu Puchu 9" loading="lazy"><figcaption>Shukar hai tum mile ❤️</figcaption></figure>
+          <figure class="polaroid reveal" data-caption="Forever yours, my Kuchu Puchu 💍"><img src="assets/kuchu puchu.10.jpeg" alt="Kuchu Puchu 10" loading="lazy"><figcaption>Forever yours 💍</figcaption></figure>
+        </div>
+      </section>
+
+      <!-- 5. LOVE LETTER -->
+      <section class="page" id="page-letter">
+        <div class="section-head reveal">
+          <p class="eyebrow">Dil se likha hua</p>
+          <h2>A Love Letter For Jaan</h2>
+          <p>Yeh khat sirf tumhare liye hai, Kuchu Puchu.</p>
+        </div>
+        <div class="letter-wrap reveal">
+          <div id="letterEnvelope" class="letter-envelope">
+            <div class="letter-flap"></div>
+            <div class="letter-seal">❤️</div>
+            <p>Mere Jaan ke naam</p>
+          </div>
+          <button id="openLetterBtn" class="btn btn-gold" type="button">Open My Letter 💌</button>
+          <article id="letterPaper" class="letter-paper hidden">
+            <h3>Mere Pyaare Kuchu Puchu,</h3>
+            <p id="letterText"></p>
+            <p class="letter-sign">— Tumhari, sirf tumhari ❤️</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 6. REASONS I LOVE YOU -->
+      <section class="page" id="page-reasons">
+        <div class="section-head reveal">
+          <p class="eyebrow">Har card mein ek wajah</p>
+          <h2>10 Reasons Why I Love My Kuchu Puchu ❤️</h2>
+          <p>Har card par click karo, Jaan.</p>
+        </div>
+        <div id="reasonsGrid" class="reasons-grid"></div>
+      </section>
+
+      <!-- 7. CUTE QUESTIONS -->
+      <section class="page" id="page-questions">
+        <div class="section-head reveal">
+          <p class="eyebrow">Thoda sa khel, bohat saara pyaar</p>
+          <h2>Cute Questions For Jaan</h2>
+        </div>
+        <div class="question-card reveal">
+          <h3>Jaan, kya tum mujhse pyaar karte ho? ❤️</h3>
+          <div class="question-actions">
+            <button class="btn btn-gold answer-btn" type="button" data-answer="Pata tha mujhe! Aur main tum se us se bhi zyada pyaar karti hoon, Kuchu Puchu! 😍❤️">Bohat zyada! 😍</button>
+            <button class="btn btn-soft answer-btn" type="button" data-answer="Obviously! Aur obviously main hi tumhari favourite person hoon! 😂❤️">Obviously meri jaan!</button>
+          </div>
+          <p class="answer-output"></p>
+        </div>
+        <div class="question-card reveal">
+          <h3>Who is your favourite person? 🤭</h3>
+          <div class="question-actions">
+            <button class="btn btn-gold answer-btn" type="button" data-answer="Tumhari favourite person main hi hoon! 😂❤️">Jawab dekho</button>
+          </div>
+          <p class="answer-output"></p>
+        </div>
+        <div class="question-card reveal">
+          <h3>Kitna pyaar karte ho mujhse? 🥺</h3>
+          <div class="love-meter">
+            <div id="loveMeterFill" class="love-meter-fill"></div>
+            <span id="loveMeterText">0%</span>
+          </div>
+          <div class="question-actions">
+            <button id="loveMeterBtn" class="btn btn-gold" type="button">Meter chalao ❤️</button>
+          </div>
+          <p class="answer-output" id="loveMeterOutput"></p>
+        </div>
+      </section>
+
+      <!-- 8. FINAL SURPRISE -->
+      <section class="page" id="page-final">
+        <div class="final-card reveal">
+          <p class="eyebrow">Aakhri baat, dil se</p>
+          <h2>Kuchu Puchu, ek baat yaad rakhna... ❤️</h2>
+          <p class="lead">Chahe zindagi mein kitne bhi ups and downs aayein, meri dua hai ke hum hamesha ek doosre ka haath thaamay rakhein.</p>
+          <p>You're my favourite person, my safe place, and my forever love.</p>
+          <div class="big-heart">❤️</div>
+          <h3 class="final-love">I LOVE YOU JAAN! ❤️</h3>
+          <button id="hugBtn" class="btn btn-gold" type="button">One More Hug? 🤗</button>
+        </div>
+      </section>
+    </main>
+
+    <div class="pager">
+      <button id="prevBtn" class="btn btn-soft" type="button">← Previous</button>
+      <span id="pageIndicator" class="page-indicator"></span>
+      <button id="nextBtn" class="btn btn-gold" type="button">Next →</button>
+    </div>
+    <footer class="footer"><p>Banaya gaya bohat saare pyaar ke saath, sirf mere Kuchu Puchu ke liye ❤️</p></footer>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox hidden">
+    <button id="lightboxClose" class="lightbox-btn lightbox-close" type="button">✕</button>
+    <button id="lightboxPrev" class="lightbox-btn lightbox-prev" type="button">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button id="lightboxNext" class="lightbox-btn lightbox-next" type="button">›</button>
+  </div>
+
+  <!-- HUG -->
+  <div id="hugOverlay" class="hug-overlay hidden">
+    <div class="hug-content">
+      <div class="hug-emoji">🤗</div>
+      <h2>Yeh lo, sab se bara wala hug, Jaan! ❤️</h2>
+      <p>Ab tum hamesha ke liye mere dil mein band ho gaye ho, Kuchu Puchu.</p>
+      <button id="hugClose" class="btn btn-gold" type="button">Hug wapas bhi do 🤭</button>
+    </div>
+  </div>
+
+  <!-- MUSIC PLAYER -->
+  <div id="musicPlayer" class="music-player hidden">
+    <button id="musicToggle" class="music-toggle" type="button"><span class="music-icon">🎵</span></button>
+    <div class="music-info">
+      <p class="music-title">Hamara gaana ❤️</p>
+      <div class="music-row">
+        <span id="musicCurrent">0:00</span>
+        <input id="musicProgress" type="range" min="0" max="100" value="0">
+        <span id="musicDuration">0:00</span>
+      </div>
+      <div class="music-row">
+        <span>🔊</span>
+        <input id="musicVolume" type="range" min="0" max="100" value="80">
+      </div>
+    </div>
+    <audio id="bgMusic" src="assets/kuchu puchu.mp3" preload="auto" loop></audio>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
